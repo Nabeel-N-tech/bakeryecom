@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Outfit', sans-serif;
+  --font-serif: 'Playfair Display', serif;
+
+  --color-bakery-50: #ffffff;
+  --color-bakery-100: #f3f4f6;
+  --color-bakery-200: #e5e7eb;
+  --color-bakery-300: #d1d5db;
+  --color-bakery-400: #9ca3af;
+  --color-bakery-500: #6b7280;
+  --color-bakery-600: #4b5563;
+  --color-bakery-700: #374151;
+  --color-bakery-800: #1f2937;
+  --color-bakery-900: #111827;
+  --color-accent-500: #ef4444;
+  --color-accent-600: #dc2626;
+}
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background-color: var(--color-bakery-50);
+  color: var(--color-bakery-900);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-serif);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-bakery-100);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-bakery-400);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-bakery-500);
+}
+
+html {
+  scroll-behavior: smooth;
+}
